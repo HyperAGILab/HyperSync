@@ -54,7 +54,7 @@ Evaluated on 20 hard commercial studio tracks (16 CN/EN pop/EDM/rock/rap + 4 JP 
 | Model | Mode | 20 Songs OnMAE | 20 Songs MedAE | 20 Songs OffMAE | 4 JP Songs OnMAE | Noisy 3–5 Lang Speech | 0ms Collapses |
 |---|---|---:|---:|---:|---:|---:|---:|
 | **HyperSync-420M** | **Full-Song Blind** | **170.7 ms** | **103.0 ms** | **208.8 ms** | **142.4 ms** | **56.8 ms** *(100% cov.)* | **0** |
-| **HyperSync-420M** | **+LRC (Q4 Soft)** | **158.7 ms** | **103.0 ms** | **199.4 ms** | **134.3 ms** | **56.8 ms** *(100% cov.)* | **0** |
+| **HyperSync-420M** | **+LRC (Asymmetric Soft)** | **158.7 ms** | **103.0 ms** | **199.4 ms** | **134.3 ms** | **56.8 ms** *(100% cov.)* | **0** |
 | OpenVPI TIFA-1.0 | +LRC (Line-Sliced) | 213.7 ms | 134.0 ms | 233.0 ms | 190.2 ms | 58.0 ms *(49% cov. on 5-lang OOV)* | 3 |
 | OpenVPI TIFA-1.0 | Full-Song Blind | 14,398 ms | 11,730 ms | — | 6,149 ms | — | 58 |
 | Qwen3-FA-0.6B | +LRC (Line-Sliced) | 521.3 ms | 311.7 ms | — | 577.1 ms | 85.2 ms | 1,705 |
