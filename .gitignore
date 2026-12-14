@@ -1,0 +1,32 @@
+# Python & virtualenvs
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Model weights, checkpoints & datasets
+weights/
+checkpoints/
+data/
+release_*/
+logs/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.onnx
+*.wav
+*.flac
+*.mp3
+*.m4a
+
+# Secrets & OS
+.env
+.env.*
+*.env
+.DS_Store
+Thumbs.db
